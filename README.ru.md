@@ -1,5 +1,7 @@
 # contrastfix
 
+![contrastfix: нечитаемые цвета и ближайшая замена](docs/cover.svg)
+
 **Серый текст красиво смотрится на вашем экране, а остальные его просто не могут прочитать.**
 
 [English version](README.md)
@@ -76,5 +78,20 @@ npx github:cacawaca/contrastfix tokens.json       # пары, которые в�
 ## Похожее
 
 [axe-core](https://github.com/dequelabs/axe-core) и Lighthouse измеряют страницу в настоящем браузере и видят наследование. Если страницу можно открыть, берите их. contrastfix нужен раньше: когда есть только стили или файл токенов и хочется сразу проверить все темы и состояния и получить цвет на замену.
+
+<!-- family -->
+## Другие инструменты
+
+Маленькие, без зависимостей, каждый делает одно дело.
+
+| | |
+| :- | :- |
+| **Экономия токенов** | [bigreads](https://github.com/cacawaca/bigreads) · [cachebreak](https://github.com/cacawaca/cachebreak) · [codeskim](https://github.com/cacawaca/codeskim) · [ctxbill](https://github.com/cacawaca/ctxbill) · [jsonslim](https://github.com/cacawaca/jsonslim) · [schemabrief](https://github.com/cacawaca/schemabrief) |
+| **Дизайн** | [a11ypeek](https://github.com/cacawaca/a11ypeek) · [darkgap](https://github.com/cacawaca/darkgap) · [design-direction](https://github.com/cacawaca/design-direction) · [huekit](https://github.com/cacawaca/huekit) · [offgrid](https://github.com/cacawaca/offgrid) · [sloplook](https://github.com/cacawaca/sloplook) · [spriteproof](https://github.com/cacawaca/spriteproof) |
+| **Безопасность** | [hiddenink](https://github.com/cacawaca/hiddenink) · [redactpipe](https://github.com/cacawaca/redactpipe) · [skillguard](https://github.com/cacawaca/skillguard) · [staylane](https://github.com/cacawaca/staylane) |
+| **Код и агенты** | [agentsync](https://github.com/cacawaca/agentsync) · [diffdesk](https://github.com/cacawaca/diffdesk) · [envgap](https://github.com/cacawaca/envgap) · [ghostimport](https://github.com/cacawaca/ghostimport) · [handoff](https://github.com/cacawaca/handoff) · [lazyscan](https://github.com/cacawaca/lazyscan) · [realapi](https://github.com/cacawaca/realapi) · [truexit](https://github.com/cacawaca/truexit) · [winwise](https://github.com/cacawaca/winwise) |
+| **Разработка ИИ-приложений** | [fakellm](https://github.com/cacawaca/fakellm) · [jsonmend](https://github.com/cacawaca/jsonmend) · [mcpcheck](https://github.com/cacawaca/mcpcheck) · [mdchunk](https://github.com/cacawaca/mdchunk) · [minieval](https://github.com/cacawaca/minieval) · [sturdyfetch](https://github.com/cacawaca/sturdyfetch) |
+| **Тексты и данные** | [csvpeek](https://github.com/cacawaca/csvpeek) · [deslop](https://github.com/cacawaca/deslop) · [i18ngap](https://github.com/cacawaca/i18ngap) · [readmeproof](https://github.com/cacawaca/readmeproof) · [srtcheck](https://github.com/cacawaca/srtcheck) |
+<!-- /family -->
 
 Лицензия: MIT
