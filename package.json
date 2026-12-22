@@ -1,0 +1,39 @@
+{
+  "name": "contrastfix",
+  "version": "0.1.0",
+  "description": "Checks text contrast in CSS (WCAG 2.2), light and dark theme, and prints the nearest colour that passes.",
+  "type": "module",
+  "bin": {
+    "contrastfix": "bin/contrastfix.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "wcag",
+    "contrast",
+    "css",
+    "oklch",
+    "dark-mode",
+    "design-tokens",
+    "color",
+    "cli",
+    "ai"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/contrastfix.git"
+  }
+}
